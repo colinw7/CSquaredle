@@ -1,0 +1,2 @@
+# CSquaredle
+Squaredle solver
